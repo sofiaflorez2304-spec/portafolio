@@ -1,0 +1,95 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap');
+
+
+body{
+    background: #000000;
+}
+#foto img{
+    width:100%;
+}
+section{
+    width: 90%;
+    max-width: 1600px;
+    height: 630px;
+    border: 1px solid #fefefe;
+    margin: 50px auto;
+
+}
+
+#fila{
+    width: 100%;
+    display: flex;
+    
+}
+
+#foto{
+    width: 34%;
+
+} 
+
+#info{
+    width: 65%;
+    padding-left: 25px;
+
+}
+
+#info h2{
+    color: #028d4c;
+    font-size: 32px;
+    font-weight: 700;
+    font-family: "Dosis", sans-serif;
+    margin-bottom: 1;
+
+}
+#info h1{
+    color: #fff2f2;
+    font-size: 56px;
+    font-weight: 700;
+    font-family: "Dosis", sans-serif;
+    margin-top: 0;
+    margin-bottom: 0;
+
+}
+
+#info #detalle{
+    width: 160px;
+    height:4px ;
+    background: #028d4c;
+    margin-bottom: 40px;
+
+}
+
+#info p{
+    color: #fbf7f7;
+    font-size:20px ;
+    font-family: "Dosis", sans-serif;
+
+}
+#info article{
+    border: 7px solid #028d4c;
+    width:93% ;
+}
+
+ article ul li{
+    color:#d6d1d1 ;
+    font: size 22px; 
+    font-family: "Dosis", sans-serif;
+    list-style: none;
+    width: 48%;
+    display: inline-block;
+    margin-bottom: 12px;
+
+ }
+
+ #info #redes{
+    margin-top: 40px;
+
+ }
+ #info #redes a{
+    margin: 0 10px;
+ }
+ 
+
+ 
